@@ -10,9 +10,13 @@ requires-python = ">=3.12"
 dependencies = [
     "loguru>=0.8.0",
     "numpy>=2.5.5",
+    "openchart",
     "polars>=2.1.0",
+    "pyarrow>=26.0.1",
     "pydantic>=2.14.4",
     "pyyaml>=6.0.4",
+    "tzdata>=2026.6",
+    "yfinance>=1.8.0",
 ]
 
 [build-system]
@@ -23,3 +27,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2.0",
 ]
+
+[tool.uv.sources]
+openchart = { git = "https://github.com/marketcalls/openchart.git" }

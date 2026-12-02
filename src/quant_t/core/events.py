@@ -76,3 +76,11 @@ class FillEvent:
     fill_price: float
     total_charges: float
     slippage: float
+    
+    
+@dataclass(frozen=True)
+class FeatureEvent:
+    timestamp_utc: datetime
+    instrument_id: str
+    market: MarketEvent
+    features: dict[str, float]
